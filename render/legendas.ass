@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Base,Barlow SemiBold,46,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,0,0,0,0,100,100,0.4,0,1,3.4,1.2,2,150,150,58,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.500,0:00:06.210,Base,,0,0,0,,Em 1978, numa sala de aula\Nde Harvard, um professor apagou o quadro-negro.
+Dialogue: 0,0:00:06.210,0:00:12.278,Base,,0,0,0,,Ele tinha desenhado uma tabela à mão, com\Nnúmeros e fórmulas, e precisava mudar um único número.
+Dialogue: 0,0:00:12.278,0:00:13.151,Base,,0,0,0,,Apagou.
+Dialogue: 0,0:00:13.151,0:00:14.751,Base,,0,0,0,,Recalculou tudo.
+Dialogue: 0,0:00:14.751,0:00:16.431,Base,,0,0,0,,Escreveu de novo.
+Dialogue: 0,0:00:16.431,0:00:17.994,Base,,0,0,0,,Apagou de novo.
+Dialogue: 0,0:00:17.994,0:00:25.900,Base,,0,0,0,,Na terceira vez, um aluno de vinte e sete anos olhou\Naquilo e pensou: isso não deveria ser feito por uma pessoa.
+Dialogue: 0,0:00:25.900,0:00:27.591,Base,,0,0,0,,Esse aluno se chamava Dan Bricklin.
+Dialogue: 0,0:00:27.591,0:00:33.515,Base,,0,0,0,,E o que ele fez nos dois anos seguintes deu origem\Na tudo o que você abre hoje quando clica no ícone verde.
+Dialogue: 0,0:00:33.515,0:00:41.756,Base,,0,0,0,,Inclusive ao fato de a Microsoft ter perdido a primeira guerra das\Nplanilhas, e ter vencido a segunda com um produto que ninguém queria fazer.

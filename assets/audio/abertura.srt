@@ -1,0 +1,40 @@
+1
+00:00:00,050 --> 00:00:06,210
+Em 1978, numa sala de aula de Harvard, um professor apagou o quadro-negro.
+
+2
+00:00:06,210 --> 00:00:12,278
+Ele tinha desenhado uma tabela à mão, com números e fórmulas, e precisava mudar um único número.
+
+3
+00:00:12,278 --> 00:00:13,151
+Apagou.
+
+4
+00:00:13,151 --> 00:00:14,751
+Recalculou tudo.
+
+5
+00:00:14,751 --> 00:00:16,431
+Escreveu de novo.
+
+6
+00:00:16,431 --> 00:00:17,994
+Apagou de novo.
+
+7
+00:00:17,994 --> 00:00:25,090
+Na terceira vez, um aluno de vinte e sete anos olhou aquilo e pensou: isso não deveria ser feito por uma pessoa.
+
+8
+00:00:25,090 --> 00:00:27,591
+Esse aluno se chamava Dan Bricklin.
+
+9
+00:00:27,591 --> 00:00:33,515
+E o que ele fez nos dois anos seguintes deu origem a tudo o que você abre hoje quando clica no ícone verde.
+
+10
+00:00:33,515 --> 00:00:41,756
+Inclusive ao fato de a Microsoft ter perdido a primeira guerra das planilhas, e ter vencido a segunda com um produto que ninguém queria fazer.
+
