@@ -1,10 +1,11 @@
 # O EXCEL NÃO NASCEU PRA GANHAR
-### Documentário — DyeiXcel
+### Documentário — DyeiXcel · **versão 2 (2026-12-02)**
 Duração alvo: **17:30** · Narração: ~2.500 palavras · Estilo: história com gente, não com datas
+Capítulos conforme `docs/PADRAO.md` (10 pastas, cap01…cap10). Tempos abaixo são **alvo** — os reais saem do áudio final.
 
 ---
 
-## ABERTURA — 0:00 (gancho, 55s)
+## ABERTURA — cap01_abertura — 0:00 (gancho, 55s)
 
 **[VISUAL: quadro-negro sendo apagado em câmera lenta. Giz caindo. Corte seco para planilha moderna.]**
 
@@ -20,7 +21,7 @@ Inclusive ao fato de a Microsoft ter perdido a primeira guerra das planilhas —
 
 ---
 
-## CAPÍTULO 1 — O QUADRO-NEGRO (1:00, 2min30s)
+## CAPÍTULO 2 — O QUADRO-NEGRO (cap02_visicalc — 1:00, 2min15s)
 
 **[VISUAL: foto de Dan Bricklin; Apple II; disquete; VisiCalc rodando.]**
 
@@ -42,7 +43,7 @@ Repare no que acabou de acontecer. A planilha criou o computador pessoal. Não o
 
 ---
 
-## CAPÍTULO 2 — O HOMEM QUE VIU O ERRO (3:30, 2min30s)
+## CAPÍTULO 3 — O HOMEM QUE VIU O ERRO (cap03_lotus — 3:15, 2min15s)
 
 **[VISUAL: Mitch Kapor; Lotus 1-2-3 em tela DOS; capa da revista; gráfico de participação de mercado.]**
 
@@ -66,9 +67,9 @@ Guardem essa frase, porque ela volta no final.
 
 ---
 
-## CAPÍTULO 3 — A MICROSOFT CHEGOU ATRASADA (6:00, 2min)
+## CAPÍTULO 4 — COMO O EXCEL NASCEU (cap04_excel_mac — 5:30, 4min)
 
-**[VISUAL: Charles Simonyi; Multiplan; disquetes; sala dos anos 80.]**
+**[VISUAL: Charles Simonyi; Multiplan; disquetes; esboços de interface; sala da Apple em 1984; Macintosh; timeline.]**
 
 A Microsoft tentou entrar nesse mercado antes. Em 1982 lançou o Multiplan, com um time liderado por Charles Simonyi — um húngaro que tinha saído do Xerox PARC, onde ajudou a criar a primeira interface gráfica e a programação orientada a objetos da empresa.
 O Multiplan era tecnicamente bom. E fracassou.
@@ -79,12 +80,6 @@ O mercado não reescreve o próprio vocabulário por causa de um produto melhor.
 Gates aprendeu a lição de um jeito que poucos CEOs admitem em público:
 "Decidimos deixar o mercado de DOS em modo texto para o Lotus, e focar na próxima geração: software gráfico, no Macintosh e no Windows."
 Ou seja: a Microsoft desistiu de ganhar naquele tabuleiro e escolheu outro.
-
----
-
-## CAPÍTULO 4 — O PROJETO QUE QUASE MORREU (8:00, 3min)
-
-**[VISUAL: esboços de interface; sala da Apple em 1984; Macintosh; timeline.]**
 
 Em 1983 nasce, dentro da Microsoft, um projeto chamado Odyssey.
 Dois nomes importam: Jabe Blumenthal, que desenhou o produto, e Doug Klunder, o desenvolvedor principal do Multiplan.
@@ -100,12 +95,6 @@ Klunder voltou e terminou o produto.
 Uma planilha que hoje movimenta bilhões nasceu com um desenvolvedor plantando alface e outro voltando de um infarto.
 E há um detalhe que quase ninguém conta: a Microsoft decidiu que o Excel no Mac **não** teria macros. A equipe achou que ninguém usaria. O Lotus Jazz tinha macros. Foi um tiro no pé — mas o Excel sobreviveu porque a interface gráfica e o mouse já valiam mais que a automação, naquele momento.
 
----
-
-## CAPÍTULO 5 — 1985: O DIA EM QUE A APPLE AJUDOU A MICROSOFT (11:00, 2min)
-
-**[VISUAL: Tavern on the Green; Jobs e Gates jovens; Excel 1.0 no Mac; comparação de telas.]**
-
 Em 2 de maio de 1985, Steve Jobs e Bill Gates subiram juntos num palco em Nova York, no Tavern on the Green, para anunciar o Excel para Macintosh.
 Pense no absurdo: a Apple apresentando publicamente o produto que ia ajudar a Microsoft a dominar o escritório — e, décadas depois, a dominar o computador pessoal.
 Naquele momento, fazia sentido. O Mac precisava de software sério. E a Microsoft precisava de um mercado onde o Lotus ainda não estava.
@@ -119,7 +108,7 @@ E um segredo de bastidor: a Microsoft teve que embutir o runtime do Windows dent
 
 ---
 
-## CAPÍTULO 6 — A VINGANÇA MAIS PETTY DA HISTÓRIA DO SOFTWARE (13:00, 2min)
+## CAPÍTULO 5 — A VINGANÇA (cap05_windows — 9:30, 2min)
 
 **[VISUAL: Windows 2.0; Excel 2.05; easter egg do 1-2-3 dançando e sendo esmagado.]**
 
@@ -138,7 +127,29 @@ O programa que dominou a década de 80 morreu sem substituto oficial, com um com
 
 ---
 
-## CAPÍTULO 7 — O CLIPPY E A LIÇÃO SOBRE O QUE O USUÁRIO NÃO PEDIU (15:00, 1min30s)
+## CAPÍTULO 6 — EXCEL NO BRASIL (cap06_brasil — 11:30, 1min30s)  ← NOVO
+
+**[VISUAL: mapa do Brasil; caixas do Excel 2.0 em DOS; primeira PC Mundo; foto de João Benito Savastano; cards da comunidade: Trovato, Rieper, Otto, Matheus, Max, Jennifer.]**
+
+Em 25 de janeiro de 1989, a Microsoft abre a subsidiária oficial no Brasil.
+No mesmo ano, João Benito Savastano volta de dois anos na Itália com caixas de Excel 2.0 — em DOS — debaixo do braço. A alfândega liberou meses depois.
+Ele escreve o primeiro artigo de Excel em português, na PC Mundo, em 1989.
+Dá os primeiros treinamentos no país. Publica o primeiro livro de Excel em português, em 1990.
+Em 1987, o Excel tinha zero por cento de participação de mercado aqui.
+Em 2005, Savastano vira o primeiro MVP Excel do Brasil. Hoje são 23 títulos consecutivos.
+
+Depois vieram os outros.
+Alessandro Trovato escalou o conteúdo gratuito como ninguém. Marcos Rieper profissionalizou o VBA.
+Otto Cannataro, Matheus Sousa e Max Andrade levaram o Excel para o YouTube e para a carreira.
+Jennifer Oliveira conectou planilha a decisão de negócio, no Power BI, dentro de 300 empresas.
+Hoje o Brasil tem uma das comunidades Excel mais ativas do mundo — toda em português, toda gratuita na ponta.
+
+**[pausa]**
+Savastano abriu a porteira. Os outros ampliaram o terreno. E foi tudo construído de graça, na ponta da comunidade.
+
+---
+
+## CAPÍTULO 7 — O CLIPPY (cap07_clippy — 13:00, 1min)
 
 **[VISUAL: Clippy; Office 97; capturas de paródia.]**
 
@@ -152,7 +163,7 @@ E vale notar: o Clippy nasceu do mesmo laboratório que criou o Bob, o cachorro 
 
 ---
 
-## CAPÍTULO 8 — 2007: A TRAIÇÃO QUE SALVOU O PRODUTO (16:30, 1min30s)
+## CAPÍTULO 8 — 2007 (cap08_ribbon — 14:00, 1min15s)
 
 **[VISUAL: Excel 2007; Ribbon; .xlsx; barra de fórmulas.]**
 
@@ -165,9 +176,9 @@ E há um detalhe que os puristas ignoram: o .xlsx permitiu que o Excel virasse *
 
 ---
 
-## CAPÍTULO 9 — O EXCEL VIROU LINGUAGEM (18:00, 1min30s)
+## CAPÍTULO 9 — O EXCEL VIROU LINGUAGEM (cap09_linguagem — 15:15, 1min)
 
-**[VISUAL: Power Query; matrizes dinâmicas; LAMBDA; Python no Excel.]**
+**[VISUAL: Power Query; matrizes dinâmicas; LAMBDA; Python no Excel; Copilot.]**
 
 O que veio depois não foi planilha. Foi plataforma.
 Power Query e Power Pivot transformaram o Excel numa ferramenta de integração de dados, não só de cálculo.
@@ -178,7 +189,7 @@ Hoje, estima-se que entre 750 milhões e 1,2 bilhão de pessoas usem Excel por m
 
 ---
 
-## CAPÍTULO 10 — A PROVOCAÇÃO FINAL (19:30, 2min)
+## CAPÍTULO 10 — A PROVOCAÇÃO FINAL (cap10_provocacao — 16:15, 1min15s)
 
 **[VISUAL: volta ao quadro-negro. corte para planilha do espectador. tela preta com texto verde aparecendo linha a linha.]**
 
@@ -207,13 +218,17 @@ O que você está construindo hoje tem as três decisões certas — plataforma,
 Se esse vídeo te deu uma ideia nova sobre uma ferramenta que você usa há anos, escreve nos comentários qual dessas três decisões você teria tomado diferente. Eu leio todos.
 E se você quer parar de usar o Excel como calculadora e começar a usar como sistema, é isso que eu ensino aqui no canal.
 
+**[Tela preta — última frase, sem música]**
+E agora, com IA, como vai sobreviver o Excel? Deixe seu comentário.
+
 ---
 
 ## NOTAS DE PRODUÇÃO
 
 **Ritmo:** 145 palavras/minuto. Pausas marcadas com `[pausa]` = 0,6s. `[corte seco]` = corte imediato, sem fade.
-**Trilha:** base ambiente tensa e discreta (pad sintetizado, sem melodia óbvia) nos capítulos 1–4; entra percussão leve no cap. 6; volta ao piano/ambiente no fechamento. Cap. 10: silêncio total no gancho final, depois bed mínima. Volume nunca acima de -22 dB sob a voz.
-**Imagens:** retratos históricos + telas reais (VisiCalc, 1-2-3, Excel 1.0/2.0/4.0, Clippy) + recriações gráficas de timeline. Nunca usar logo de terceiro de forma que sugira parceria.
+**Trilha:** lo-fi contínua e discreta sob a voz (nunca acima de −22 dB). Percussão leve entra no cap. 5, recua no cap. 7, sobe para o cap. 10. **Silêncio total na frase final.**
+**Imagens:** retratos históricos + telas reais (VisiCalc, 1-2-3, Excel 1.0/2.0/3.0, Ribbon, Clippy) + recriações gráficas de timeline. Nunca usar logo de terceiro de forma que sugira parceria. Fotos de pessoas: só imagem pública, com nome na tela.
 **Legenda:** queimada, 2 linhas, fonte sans condensada, alto contraste, margem inferior 12%.
 **Cor da marca DyeiXcel:** verde planilha (#217346) como acento, fundo grafite (#111315).
-**Voz:** XTTS v2 (Coqui TTS) local no Dell 2014 — pipeline: texto com acentos + "..." → blocos 190 chars → ffmpeg highpass 90 + arnndn (RNN) + loudnorm → saida/clonado_<data>.mp3/.wav
+**Voz:** XTTS v2 (Coqui TTS) — pipeline: texto com acentos + "..." → blocos 190 chars → ffmpeg highpass 90 + arnndn (RNN) + loudnorm → `assets/audio/narracao_final.mp3`.
+**CTA:** canal apenas (inscrever, comentar, compartilhar). **Nada de marca AID.**

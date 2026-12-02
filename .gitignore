@@ -1,0 +1,21 @@
+# --- saídas e temporários ---
+render/*.mp4
+render/lista*.txt
+render/seg_*.mp4
+.tmp/
+voz/saida/
+voz/venv/
+*.tmp-*
+
+# --- ferramentas locais (não fazem parte do projeto) ---
+.expx/
+.claude/
+.opencode/
+
+# --- histórico da conversa: fica só na máquina do dono (dados pessoais) ---
+messages.html
+
+# --- áudio de trabalho ---
+assets/audio/*.wav
+assets/musica/*.wav
+!assets/musica/bed.wav
